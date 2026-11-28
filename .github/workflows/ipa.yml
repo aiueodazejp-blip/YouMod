@@ -251,6 +251,9 @@ jobs:
 
       - name: Clone YouGroupSettings
         run: git clone --quiet --depth=1 https://github.com/PoomSmart/YouGroupSettings.git
+      - name: Download YTAppVersionSpoofer
+        run: curl -sL https://github.com -o ${{ github.workspace }}/ytspoofer.deb
+
            
       - name: Clone YTVideoOverlay
         if: ${{ inputs.youpip || inputs.ytuhd || inputs.youquality }}
